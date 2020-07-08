@@ -1,0 +1,1 @@
+![CancellationToken](https://user-images.githubusercontent.com/1471612/86960760-daa56300-c114-11ea-8cef-f66970a2ef58.png)
