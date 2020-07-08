@@ -21,17 +21,19 @@ CancellationToken cancellationToken = CancellationToken.create();
 ```java
 // Invoke the first API with CancellationToken
 //
-storageClient.getBlobPropertiesWithRestResponse(params, cancellationToken, new Callback<BlobGetPropertiesResponse>() {
-   @Override
-   public void onResponse(BlobGetPropertiesResponse properties) {
-      // ..
-   }
+storageClient.getBlobPropertiesWithRestResponse(params, 
+   cancellationToken, 
+   new Callback<BlobGetPropertiesResponse>() {
+       @Override
+       public void onResponse(BlobGetPropertiesResponse properties) {
+          // ..
+       }
    
-   @Override
-   public void onFailure(Throwable t) {
-      // ..
-   }
-});
+       @Override
+       public void onFailure(Throwable t) {
+          // ..
+       }
+    });
 ```
 
 ```java
