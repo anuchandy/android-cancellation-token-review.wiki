@@ -4,7 +4,7 @@
 <br/>
 <br/>
 
-![CancellationToken](https://user-images.githubusercontent.com/1471612/86960760-daa56300-c114-11ea-8cef-f66970a2ef58.png)
+![CancellationToken](https://user-images.githubusercontent.com/1471612/86963206-fd397b00-c118-11ea-9b7e-0fb3e5d24ca0.png)
 
 
 
