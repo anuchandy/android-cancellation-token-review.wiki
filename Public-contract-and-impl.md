@@ -24,6 +24,7 @@ CancellationToken cancellationToken = CancellationToken.create();
 storageClient.getBlobPropertiesWithRestResponse(params, 
    cancellationToken, 
    new Callback<BlobGetPropertiesResponse>() {
+
        @Override
        public void onResponse(BlobGetPropertiesResponse properties) {
           // ..
@@ -40,6 +41,7 @@ storageClient.getBlobPropertiesWithRestResponse(params,
 // Invoke the second API with "same" CancellationToken
 //
 storageClient.deleteWithRestResponse(params, cancellationToken, new Callback<Void>() {
+
    @Override
    public void onResponse(Void ignored) {
       // ..
